@@ -1,6 +1,6 @@
 cask "showtake" do
-  version "1.10.0,33"
-  sha256 "76613b8973105dd13e2d85dbf8839c9918ad32b6865489ba4232e5a2d0594c67"
+  version "1.10.2,34"
+  sha256 "c1ab1ba87c62c99b793ef4d163a3a3cb33e03baf34dc1616f3539cf6d341bfb3"
 
   url "https://downloads.showtake.app/#{version.csv.first}/#{version.csv.second}/ShowTake_#{version.csv.first}_#{version.csv.second}.dmg"
   name "ShowTake"
