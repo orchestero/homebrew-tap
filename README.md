@@ -9,5 +9,5 @@ brew install --cask orchestero/tap/showtake@beta   # beta builds
 ```
 
 ShowTake updates itself (Sparkle), so `brew upgrade` is only needed if you turn automatic updates off. The casks are
-updated by the release pipeline; please report problems at
+updated by the release pipeline (this GitHub repository is a read-only mirror: pull requests here are not merged); please report problems at
 [orchestero/showtake-issues](https://github.com/orchestero/showtake-issues/issues).
